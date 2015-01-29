@@ -10,4 +10,4 @@ Auto-boxing are evil. To trigger an error message in eclipse for every boxing/un
 
 This is also illustrated below:
 
-![Make boxing/unboxing an error message in Eclipse](https://github.com/eea/eprtr2/tree/master/doc/box_unbox_error.eclipse.png)
+![Make boxing/unboxing an error message in Eclipse](https://github.com/eea/eprtr2/blob/master/doc/box_unbox_error_eclipse.png)
