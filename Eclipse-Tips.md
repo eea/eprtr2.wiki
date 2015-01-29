@@ -1,6 +1,6 @@
 
 ## Make boxing/unboxing an error in eclipse
-Auto-boxing are evil. To trigger an error message in eclipse for every boxing/unboxing incident to the folloing
+Auto-boxing are evil. To trigger an error message in eclipse for every boxing/unboxing incident then do the following
 
 1. Go to Eclipse Preferences (Window > Preferences)
 2. Go to Java > Compiler > Error and Warnings
