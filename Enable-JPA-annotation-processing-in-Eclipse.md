@@ -1,5 +1,3 @@
-## Enable JPA annotation processing in Eclipse
-
 JPA annotation processing generates metadata classes for all entities in the project, that features type-safe dynamic queries. Enable it by performing the below steps.
 
 1. Go to Eclipse Marketplace (Help > Eclipse Marketplace)
