@@ -1,0 +1,1 @@
+[Setting up maven dependency for SQL Server](http://stackoverflow.com/questions/6942407/setting-up-maven-dependency-for-sql-server)
