@@ -12,7 +12,7 @@ There are a number of ways to retrieve data from the database using JPA. In this
 
 1. _JPA Named Queries_ 
   * should be used for all simple queries such as _find by name_ and _find all_ etc 
-  * ex. [eea.eprtr.dao.LovCountryRepository#get](../blob/master/README.md)
+  * ex. [eea.eprtr.dao.LovCountryRepository#get](../blob/master/src/main/java/eea/eprtr/dao/LovCountryRepository.java)
 2. _JPA Criteria Queries_
 
 
