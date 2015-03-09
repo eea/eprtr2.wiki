@@ -7,6 +7,10 @@ The front-end of the _e-PRTR_ application is a single page _GIS_ _AngularJS_ app
 ## Back-end
 The back-end of the _e-PRTR_ application is based on _Spring-MVC_ using _JPA_ 2.1 (_Hibernate_) as the data abstraction layer between the services and the database.
 
+#### JPA configuration (persistence.xml)
+1. _exclude-unlisted-classes_ is set to _false_ meaning that all entities will be auto-discovered using annotations.
+2. Second level cache has been enabled with EhCache as the provider.
+
 #### Querying the database
 There are a number of ways to retrieve data from the database using JPA. In this project we use _JPA Named Queries_ and _JPA Criteria Queries_.
 
