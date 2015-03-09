@@ -8,7 +8,14 @@ The front-end of the _e-PRTR_ application is a single page _GIS_ _AngularJS_ app
 The back-end of the _e-PRTR_ application is based on _Spring-MVC_ using _JPA_ 2.1 (_Hibernate_) as the data abstraction layer between the services and the database.
 
 #### Querying the database
-There are a number of ways to retrieve data from the database using JPA. In this project we use _JPA Named Queries_ and _JPA Criteria API_.
+There are a number of ways to retrieve data from the database using JPA. In this project we use _JPA Named Queries_ and _JPA Criteria Queries_.
+
+1. _JPA Named Queries_ 
+  * should be used for all simple queries such as _find by name_ and _find all_ etc 
+  * ex. [eea.eprtr.dao.LovCountryRepository#get](../../blob/master/README.md)
+2. _JPA Criteria Queries_
+
+
 
 #### Recommend reading
 1. _Pro JPA 2_, Mike Keith and Merrick Schincariol
