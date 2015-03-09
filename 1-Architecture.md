@@ -10,6 +10,7 @@ The back-end of the _e-PRTR_ application is based on _Spring-MVC_ using _JPA_ 2.
 #### JPA configuration (persistence.xml)
 1. _exclude-unlisted-classes_ is set to _false_ meaning that all entities will be auto-discovered using annotations.
 2. Second level cache has been enabled with EhCache as the provider.
+3. All other configuration parameters is done using annotations on the entity classes.
 
 #### Querying the database
 There are a number of ways to retrieve data from the database using JPA. In this project we use _JPA Named Queries_ and _JPA Criteria Queries_.
