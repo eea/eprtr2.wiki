@@ -14,7 +14,8 @@ There are a number of ways to retrieve data from the database using JPA. In this
   * should be used for all simple queries such as _find by name_ and _find all_ etc 
   * ex. [eea.eprtr.dao.LovCountryRepository#get](../blob/master/src/main/java/eea/eprtr/dao/LovCountryRepository.java)
 2. _JPA Criteria Queries_
-
+  * should be used for all complex queries such as complex filtering queries
+  * ex. [eea.eprtr.dao.FacilitySearchController#facilitySearch](../blob/master/src/main/java/eea/eprtr/controller/FacilitySearchController.java)
 
 
 #### Recommend reading
