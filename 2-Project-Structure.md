@@ -31,4 +31,20 @@ The main page is located at `src/main/webapp/index.html`.
 
 #### Java / Spring MVC
 
-The Java code is located at `src/main/java`.
+##### Code
+
+The Java code is located at `src/main/java` (the Java test code is located at `src/test/java`).
+
+##### Configuration
+
+The configuration files is located at `src/main/resources` and `src/main/webapp/WEB-INF` (the test configuration files is located at `src/test/resources`).
+
+###### Spring configuration
+
+The Spring configuration file is located at `src/main/webapp/WEB-INF/spring-mvc-config.xml`.
+
+The following is configured
+1. Enable static file serving (such as js, css and html).
+2. Enable component scan for the `eea.eprtr.controller`and `eea.eprtr.dao` packages so that classes annotated with @Component and descendants (@RestController, @Repository, etc.) will be auto-discovered and be part of the configuration.
+3. Enable JPA with Hibernate as the persistence provider 
+4. Initializing the jdbc datasource from jndi using the name 'jdbc/datasource' (which requires that a data source has been configured in the server.xml or context.xml for the tomcat server instance).
