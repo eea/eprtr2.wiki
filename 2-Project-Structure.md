@@ -35,6 +35,18 @@ The main page is located at `src/main/webapp/index.html`.
 
 The Java code is located at `src/main/java` (the Java test code is located at `src/test/java`).
 
+###### eea.eprtr.controller
+
+This Java package contains all the Spring MVC controllers hosting the REST services. Each controller must be annotated with @RestController and the serving methods must be annotated with @RequestMapping annotations. If the controller depends on a repository (fancy name for DAO), then the dependencies are injected using @Autowired annotations.
+
+###### eea.eprtr.dao
+
+This Java package contains all the DAO related classes. Repository classes are annotated with the @Repository annotation to be injectable into to another managed class. Filter classes are meant as reusable components for the different search services.
+
+###### eea.eprtr.model
+
+The Java package contains all the entity classes.
+
 ##### Configuration
 
 The configuration files is located at `src/main/resources` and `src/main/webapp/WEB-INF` (the test configuration files is located at `src/test/resources`).
