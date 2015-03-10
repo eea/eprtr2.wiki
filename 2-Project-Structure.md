@@ -48,7 +48,7 @@ The following is configured:
 1. Enable static file serving (such as js, css and html).
 2. Enable component scan for the `eea.eprtr.controller`and `eea.eprtr.dao` packages so that classes annotated with @Component and descendants (@RestController, @Repository, etc.) will be auto-discovered and be part of the configuration.
 3. Enable JPA with Hibernate as the persistence provider 
-4. Initializing the jdbc datasource from jndi using the name 'jdbc/datasource' (which requires that a data source has been configured in the server.xml or context.xml for the tomcat server instance).
+4. Initializing the jdbc datasource from jndi using the name `jdbc/datasource` (which requires that a data source has been configured in the server.xml or context.xml for the tomcat server instance).
 
 ###### JPA configuration
 
@@ -59,4 +59,8 @@ The following is configured:
 1. _exclude-unlisted-classes_ is set to _false_ meaning that all entity classes will be auto-discovered using annotations.
 2. Second level cache has been enabled with EhCache as the provider.
 3. All other configuration parameters is done using annotations on the entity classes.
+
+The `database-mapping.xml` configuration file (located at `src/main/resources/META-INF`) defines the schema etc. to use when generating native queries (from JPA queries).
+
+The `persistence-test.xml` configuration file (located at `src/main/resources/META-INF`) is used for the unit tests and should not be moved (the reason being that JPA requires that the persistence configuration file located in the same jar file as the persistence classes).
 
