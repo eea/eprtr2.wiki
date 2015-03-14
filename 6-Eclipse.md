@@ -25,7 +25,7 @@ JPA annotation processing generates metadata classes for all entities in the pro
 4. Restart Eclipse as requested
 5. Go to Eclipse Preferences (Window > Preferences)
 6. Go to Maven > Annotation Processing
-7. Select the first option (Automatically configure JDT ...)
+7. Select the third option (Do not ...)
 8. Click OK
 
 ![Install m2e-apt in Eclipse Market place](https://github.com/eea/eprtr2/blob/master/doc/preferences_apt.png)
