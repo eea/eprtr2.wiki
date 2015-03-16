@@ -25,8 +25,10 @@ There are a number of ways to retrieve data from the database using JPA. In this
 
 #### Translation
 For the moment, we only support English but we might need to support other languages. 
-Titles, text, tooltips etc. are stored in a JSON file and integrated using the _translationService which is defined in: ../blob/master/src/src/main/webapp/views/home/home.js.
+Titles, text, tooltips etc. are stored in a JSON file and integrated using the _translationService_ which is defined in: ../blob/master/src/src/main/webapp/views/home/home.js.
+
 The current resource file can be found here: (../blob/master/src/main/webapp/translations/eprtr-resource_en-gb.json).
+
 The resource file is divided into main areas: 
 `{“Main Area 1": `
    `{“key1”:”Value”, `
@@ -36,6 +38,7 @@ The resource file is divided into main areas:
 `}`
 
 It is optional to add a Main Area in the translationService call. If a Main Area is provided only the key, value pais for that is returned, otherwise the entire resource file will be returned. 
+
 `translationService.get('Main Area 1').then(function (data) {`
    `$scope.translation_main_area_1 = data;`
 `});`
