@@ -5,6 +5,7 @@ Contents:
 + [Enable JPA Tools (specifically Generate Entities from Tables...)](#enable-jpa-tools-specifically-generate-entities-from-tables)
   + [Generate Entities from Tables](#generate-entities-from-tables)
 + [Setting up Tomcat in Eclipse](#setting-up-tomcat-in-eclipse)
+  + [Running the Tomcat server instance](https://github.com/eea/eprtr2/wiki/6-Eclipse#running-the-tomcat-server-instance)
 
 
 ## Make boxing/unboxing an error in eclipse
@@ -96,7 +97,6 @@ JPA annotation processing generates metadata classes for all entities in the pro
 _Always start the server instance in debug mode (using the "Debug" menu item in the context-menu)._ 
 
 Doing this will enable _JPDA HCR_ as described in [How to Set Up Hot Code Replacement with Tomcat and Eclipse](https://www.redfin.com/devblog/2009/09/how_to_set_up_hot_code_replacement_with_tomcat_and_eclipse.html) and [Eclipse WTP Tomcat hot deploy](https://ducquoc.wordpress.com/2010/11/06/eclipse-wtp-tomcat-hot-deploy/).
-
 
 
 
