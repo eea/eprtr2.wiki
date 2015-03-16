@@ -62,7 +62,19 @@ There are a number of ways to retrieve data from the database using JPA. In this
 
 #### Testing
 
+For the backend JUnit tests we use the _Unitils JUnit4 test class runner_ which enables the test to use the _@DataSet_ annotation to import test data and the _@SpringApplicationContext_ annotation to initialize the spring application context.
+
+##### Testing the Controller
+
+Example: 
+
+[NaceActivityControllerTest.java](../blob/master/src/test/java/eea/eprtr/controller/NaceActivityControllerTest.java)
+
+##### Testing the Repository
  
+Example: 
+
+[NaceActivityRepositoryTest.java](../blob/master/src/test/java/eea/eprtr/dao/NaceActivityRepositoryTest.java)
 
 #### Recommend reading
 1. _Pro JPA 2_, Mike Keith and Merrick Schincariol
