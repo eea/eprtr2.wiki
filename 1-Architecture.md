@@ -1,6 +1,16 @@
 ## Front-end 
 The front-end of the _e-PRTR_ application is a single page _GIS_ _AngularJS_ application that uses a number of _REST_ services for data retrieval. 
 
+#### Testing
+
+The frontend contains logic, so it should be tested as well. 
+
+The tests are expressed as _Jasmine_ specs (see [Jasmine introduction](http://jasmine.github.io/2.0/introduction.html)).
+
+Example: 
+
+[activity-search-filter_test.js](../blob/master/src/main/webapp/components/activity-search-filter/activity-search-filter_test.js)
+
 #### Recommend reading
 1. _AngularJS: Up and Running: Enhanced Productivity with Structured Web Apps_, Shyam Seshadri and Brad Green
 
@@ -22,6 +32,8 @@ There are a number of ways to retrieve data from the database using JPA. In this
 2. _JPA Criteria Queries_
   * should be used for all complex queries such as complex filtering queries
   * ex. [eea.eprtr.dao.FacilitySearchController#facilitySearch](../blob/master/src/main/java/eea/eprtr/controller/FacilitySearchController.java)
+
+#### Testing
 
 #### Translation
 For the moment, we only support English but we might need to support other languages. 
