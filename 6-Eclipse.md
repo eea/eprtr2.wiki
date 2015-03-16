@@ -82,6 +82,12 @@ JPA annotation processing generates metadata classes for all entities in the pro
 3. In the modules tab click the _Edit..._ button and uncheck _Auto reloading enabled_ and click _Save_.
 4. Press _Ctrl+S_
 
+##### Running the Tomcat server instance
+
+_Always start the server instance in debug mode (using the "Debug" menu item in the context-menu)._ 
+
+Doing this will enable _JPDA HCR_ as described in [How to Set Up Hot Code Replacement with Tomcat and Eclipse](https://www.redfin.com/devblog/2009/09/how_to_set_up_hot_code_replacement_with_tomcat_and_eclipse.html).
+
 
 
 
