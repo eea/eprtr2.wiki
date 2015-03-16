@@ -32,7 +32,7 @@ JPA annotation processing generates metadata classes for all entities in the pro
 
 ## Enable JPA Tools (specifically Generate Entities from Tables...)
 
-### Add driver definition for Microsoft SQL (jtds)
+##### Add driver definition for Microsoft SQL (jtds)
 
 1. Go to Window > Preferences
 2. Go to Data Management > Driver Definitions
@@ -44,7 +44,7 @@ JPA annotation processing generates metadata classes for all entities in the pro
 ![Eclipse Preferences - Add Driver Definition](https://github.com/eea/eprtr2/blob/master/doc/new_driver_definition_jarlist.png)
 ![Eclipse Preferences - Add Driver Definition](https://github.com/eea/eprtr2/blob/master/doc/new_driver_definition_properties.png)
 
-### Add Connection Profile
+##### Add Connection Profile
 
 1. Goto Database Development perspective
 2. Right-click on Database Connections and click New...
@@ -58,7 +58,7 @@ JPA annotation processing generates metadata classes for all entities in the pro
 
 ![New Connection Profile - Connect](https://github.com/eea/eprtr2/blob/master/doc/new_connection_profile_connect.png)
 
-### Generate Entities from Tables
+##### Generate Entities from Tables
 
 1. Right-click the project and select JPA Tools > Generate Entities from Tables
 2. Select connection and schema and select the tables for which you wish to generate entities, and un-check "List generated classes in persistence.xml", and click Next twice
@@ -68,4 +68,20 @@ JPA annotation processing generates metadata classes for all entities in the pro
 3. Set the package to "eea.eprtr.model" and click Finish.
 
 ![Generate entities](https://github.com/eea/eprtr2/blob/master/doc/generate_entities_2.png)
+
+## Setting up Tomcat in Eclipse
+
+1. Create a new Tomcat instance as illustrated below.
+2. Add a resource to the context.xml as described in README.md (use the one with the jtds driver). The tags must be replaced by proper values.
+3. Disable automatic reloading as illustrated below.
+
+##### Creating a Tomcat instance for the eprtr project
+
+
+
+
+
+
+
+
 
