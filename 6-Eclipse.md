@@ -86,8 +86,7 @@ JPA annotation processing generates metadata classes for all entities in the pro
 
 _Always start the server instance in debug mode (using the "Debug" menu item in the context-menu)._ 
 
-Doing this will enable _JPDA HCR_ as described in [How to Set Up Hot Code Replacement with Tomcat and Eclipse](https://www.redfin.com/devblog/2009/09/how_to_set_up_hot_code_replacement_with_tomcat_and_eclipse.html).
-
+Doing this will enable _JPDA HCR_ as described in [How to Set Up Hot Code Replacement with Tomcat and Eclipse](https://www.redfin.com/devblog/2009/09/how_to_set_up_hot_code_replacement_with_tomcat_and_eclipse.html) and [Eclipse WTP Tomcat hot deploy](https://ducquoc.wordpress.com/2010/11/06/eclipse-wtp-tomcat-hot-deploy/).
 
 
 
