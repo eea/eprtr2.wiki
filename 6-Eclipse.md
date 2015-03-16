@@ -71,14 +71,16 @@ JPA annotation processing generates metadata classes for all entities in the pro
 
 ## Setting up Tomcat in Eclipse
 
-1. Create a new Tomcat instance as illustrated below.
+1. Create a new Tomcat instance (and add the eprtr project in the second step).
 2. Add a resource to the context.xml as described in README.md (use the one with the jtds driver). The tags must be replaced by proper values.
-3. Disable automatic reloading as illustrated below.
+3. Disable automatic reloading for the Tomcat instance as illustrated below.
 
-##### Creating a Tomcat instance for the eprtr project
+##### Disable automatic reloading for the Tomcat instance
 
-
-
+1. Double-click the server instance.
+2. In the overview tab expand the _Publishing_ section and select the _Automatically publish when resources change_ option (if not already selected).
+3. In the modules tab click the _Edit..._ button and uncheck _Auto reloading enabled_ and click _Save_.
+4. Press _Ctrl+S_
 
 
 
