@@ -64,6 +64,10 @@ There are a number of ways to retrieve data from the database using JPA. In this
 
 For the backend JUnit tests we use the _Unitils JUnit4 test class runner_ which enables the test to use the _@DataSet_ annotation to import test data and the _@SpringApplicationContext_ annotation to initialize the spring application context.
 
+The backend tests require that tables/views involved has been initialized using Liquibase. The initialization is done as part of the _Maven_ build.
+
+The tables/views are configured in [changelog-master.xml](../blob/master/database/changelog-master.xml) and files included by this file.
+
 ##### Testing the Controller
 
 Example: 
